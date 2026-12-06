@@ -43,9 +43,6 @@ body {
 
         color: gray;
     }
-/* =========================
-   TARJETA PRINCIPAL
-========================= */
 
 .card {
 
@@ -54,6 +51,8 @@ body {
 
     padding: 45px 30px;
 
+   
+    
     text-align: center;
 
     background: rgba(10, 15, 25, 0.82);
